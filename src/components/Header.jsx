@@ -105,6 +105,7 @@ const handleOpenLogin = () => {
            <button
               type="button"
               className="host-link"
+              aria-label="Become a Host"
               onClick={async () => {
                 setIsUserMenuOpen(false);
 
@@ -122,12 +123,14 @@ const handleOpenLogin = () => {
                 navigate("/host");
               }}
             >
-              Become a Host
+              <span className="host-label-full">Become a Host</span>
+              <span className="host-label-mobile">Host</span>
             </button>
               
             <button
               type="button"
               className="host-link"
+              aria-label="Try host demo"
               onClick={async () => {
                 setIsUserMenuOpen(false);
 
@@ -144,7 +147,8 @@ const handleOpenLogin = () => {
                 navigate("/host");
               }}
             >
-              Try host demo
+              <span className="host-label-full">Try host demo</span>
+              <span className="host-label-mobile">Host demo</span>
             </button>
 
 
