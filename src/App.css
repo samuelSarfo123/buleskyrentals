@@ -3358,6 +3358,7 @@ LOADING AND ERROS
   .site-header .site-logo h2 {
     font-size: 1rem;
     white-space: normal;
+    overflow-wrap: anywhere;
   }
 
   .site-header .logo-icon {
@@ -3365,11 +3366,11 @@ LOADING AND ERROS
   }
 
   .site-header .header-right {
-    grid-area: 3 / 1 / 4 / -1;
+    grid-area: 1 / 2;
     min-width: 0;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 4px 8px;
+    justify-content: flex-end;
+    flex-wrap: nowrap;
+    gap: 4px;
   }
 
   .site-header .header-right .host-link {
@@ -3377,13 +3378,15 @@ LOADING AND ERROS
     align-self: center;
     min-height: 44px;
     margin: 0;
-    padding: 8px 10px;
+    padding: 4px 5px;
     border-color: transparent;
     background: transparent;
     color: #1d4ed8;
     font-size: 12px;
     white-space: normal;
     text-align: center;
+    max-inline-size: 68px;
+    line-height: 1.15;
   }
 
   .site-header .header-right .host-link:hover {
