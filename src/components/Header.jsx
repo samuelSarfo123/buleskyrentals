@@ -124,14 +124,29 @@ const handleOpenLogin = () => {
             >
               Become a Host
             </button>
-
+              
             <button
               type="button"
-              className="globe-button"
-              aria-label="Language selector"
+              className="host-link"
+              onClick={async () => {
+                setIsUserMenuOpen(false);
+
+                const { error } = await supabase.auth.signInWithPassword({
+                  email: import.meta.env.VITE_DEMO_HOST_EMAIL,
+                  password: import.meta.env.VITE_DEMO_HOST_PASSWORD,
+                });
+
+                if (error) {
+                  window.alert("The host demo is temporarily unavailable. Please try again.");
+                  return;
+                }
+
+                navigate("/host");
+              }}
             >
-              <FiGlobe />
+              Try host demo
             </button>
+
 
             <div className="user-menu-wrapper">
               <button

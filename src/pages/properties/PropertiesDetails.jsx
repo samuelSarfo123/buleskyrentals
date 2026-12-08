@@ -199,21 +199,26 @@ useEffect(() => {
   }
 };
 
-  if (loading) return 
+if (loading) return (
   <div className="loading">
     <h1>Loading property...</h1>
-  </div>;
-  if (error) return 
+  </div>
+);
+
+if (error) return (
   <div className="error-container">
     <h1>There was an error: {error.message}</h1>
-  </div>;
-  if (!property) return 
+  </div>
+);
+
+if (!property) return (
   <div className="not-found-container">
     <h2>Property not found</h2>
-  <Link to="/" className="link-button">
-     Back to properties
-  </Link>
-  </div>;
+    <Link to="/" className="link-button">
+      Back to properties
+    </Link>
+  </div>
+);
 
   return (
     <div className="property-detail-container">

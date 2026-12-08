@@ -58,7 +58,7 @@ const fetchHostReviews = async (currentHostId) => {
       // 1. Fetch properties owned by this host
       const { data: hostProperties } = await supabase
         .from("properties")
-        .select("id, name, title, host_id")
+        .select("id, name")
         .eq("host_id", String(currentHostId));
 
       const activeProps = hostProperties || [];

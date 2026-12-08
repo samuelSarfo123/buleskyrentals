@@ -45,7 +45,7 @@ export default function OperationsManager(props) {
         if (properties.length === 0) {
           const { data: propData } = await supabase
             .from('properties')
-            .select('id, name, title')
+            .select('id, name')
             .eq('host_id', user.id);
 
           if (propData && propData.length > 0) {
