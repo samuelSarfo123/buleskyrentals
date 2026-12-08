@@ -1,0 +1,98 @@
+.bluesky-info {
+  width: min(100%, 1040px);
+  min-height: 60vh;
+  margin: 0 auto;
+  padding: 40px 24px 64px;
+  color: #334155;
+}
+
+.bluesky-info,
+.bluesky-info * {
+  box-sizing: border-box;
+}
+
+.bluesky-info__back,
+.bluesky-info__link {
+  display: inline-block;
+  color: #1d4ed8;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.bluesky-info__heading {
+  max-width: 720px;
+  padding: 40px 0 32px;
+}
+
+.bluesky-info__eyebrow {
+  margin: 0 0 12px;
+  color: #1d4ed8;
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 1.5px;
+}
+
+.bluesky-info__heading h1 {
+  margin: 0 0 16px;
+  color: #0f2747;
+  font-size: clamp(30px, 5vw, 48px);
+  line-height: 1.15;
+  letter-spacing: -1px;
+}
+
+.bluesky-info__heading > p:last-child {
+  margin: 0;
+  color: #526780;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.bluesky-info__body {
+  display: grid;
+  gap: 24px;
+}
+
+.bluesky-info__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.bluesky-info__card {
+  min-width: 0;
+  padding: clamp(22px, 4vw, 36px);
+  border: 1px solid #cbdff5;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 4px 18px rgb(15 39 71 / 4%);
+  overflow-wrap: anywhere;
+}
+
+.bluesky-info__card h2 {
+  margin: 0 0 12px;
+  color: #0f2747;
+  font-size: 21px;
+}
+
+.bluesky-info__card p {
+  margin: 0 0 18px;
+  line-height: 1.8;
+}
+
+.bluesky-info__card p:last-child {
+  margin-bottom: 0;
+}
+
+.bluesky-info__card p + h2 {
+  margin-top: 28px;
+}
+
+.bluesky-info__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  margin: 4px 0 16px;
+  padding: 12px 22px;
+
+}
